@@ -33,8 +33,6 @@ baronessfaron	Discord:<@!544245909639397378>
 		Ralts: Sad,Joyous,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined
 		Makuhita: Happy,Pain,Surprised,Teary-Eyed
 		Mawile: Sad,Joyous,Crying,Pain,Shouting,Stunned,Teary-Eyed,Dizzy,Determined
-		Whiscash: 
-
 		Shuppet: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Normal,Pain,Sad,Shouting,Sigh,Special0,Stunned,Surprised,Teary-Eyed,Worried
 		Banette: Angry,Angry^,Crying,Crying^,Determined,Determined^,Dizzy,Dizzy^,Happy,Happy^,Inspired,Inspired^,Joyous,Joyous^,Shouting,Shouting^,Sigh,Sigh^,Stunned,Stunned^,Teary-Eyed^,Worried,Worried^
 		Chimecho: Sad,Worried
